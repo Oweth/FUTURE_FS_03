@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>Ember & Salt — Modern Bistro | Future Interns FS Task 3</title>
+    <meta name="description" content="Ember & Salt — A modern bistro serving bold flavours, seasonal ingredients, and unforgettable dining experiences in the heart of the city."/>
+    <meta name="keywords" content="restaurant, bistro, dining, food, local business, ember salt"/>
+    <link rel="preconnect" href="https://fonts.googleapis.com"/>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400;1,600&family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet"/>
+    <link rel = "stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- NAVIGATIONS -->
+    <nav id="navbar">
+    <div class="nav-logo">Ember<span>&</span>Salt</div>
+    <ul class="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#menu">Menu</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#testimonials">Reviews</a></li>
+        <li><a href="#reservation">Reserve</a></li>
+    </ul>
+    <a href="#reservation" class="nav-cta">Book a Table</a>
+    </nav>
+
+    <!-- HERO -->
+    <section class="hero" id="home">
+    <div class="hero-texture"></div>
+    <div class="hero-glow"></div>
+    <div class="hero-content">
+        <div class="hero-tag">Est. 2019 · Modern Bistro</div>
+        <h1>Where Fire<br/>Meets <em>Flavour</em></h1>
+        <p class="hero-sub">Seasonal ingredients, live-fire cooking, and an atmosphere crafted for moments worth remembering.</p>
+        <div class="hero-btns">
+        <a href="#menu" class="btn-main">View Our Menu</a>
+        <a href="#reservation" class="btn-outline">Reserve a Table</a>
+        </div>
+    </div>
+    <div class="hero-scroll">
+        <div class="scroll-line"></div>
+        Scroll
+    </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="about" id="about">
+    <div class="about-inner">
+        <div class="about-image-wrap fade-up">
+        <div class="about-image">🔥</div>
+        <div class="about-float">
+            Open Since 2019<br/>
+            <span>Redefining local dining</span>
+        </div>
+        </div>
+        <div class="fade-up" style="transition-delay:0.15s">
+        <div class="section-tag">Our Story</div>
+        <h2 class="section-title">Rooted in<br/><em>Honest Cooking</em></h2>
+        <p class="section-body">Ember & Salt was born from a simple belief — great food doesn't need to be complicated. We source directly from local farmers and let fire do the rest. Every dish is a conversation between season, flame, and craft.</p>
+        <div class="about-stats">
+            <div class="about-stat">
+            <div class="about-stat-num">12+</div>
+            <div class="about-stat-label">Local farm partners</div>
+            </div>
+            <div class="about-stat">
+            <div class="about-stat-num">6yrs</div>
+            <div class="about-stat-label">Serving the community</div>
+            </div>
+            <div class="about-stat">
+            <div class="about-stat-num">4.9★</div>
+            <div class="about-stat-label">Average guest rating</div>
+            </div>
+            <div class="about-stat">
+            <div class="about-stat-num">200+</div>
+            <div class="about-stat-label">Covers per weekend</div>
+            </div>
+        </div>
+        </div>
+    </div>
+    </section>
+
+    <!-- MENU -->
+    <section class="menu-section" id="menu">
+    <div class="menu-inner">
+        <div class="menu-header fade-up">
+        <div class="section-tag">Our Menu</div>
+        <h2 class="section-title" style="color:#fff">Seasonal <em>Selections</em></h2>
+        <p class="section-body" style="max-width:480px;margin:0 auto;">Every item changes with the season. Here's a taste of what's on now.</p>
+        </div>
+        <div class="menu-tabs">
+        <button class="menu-tab active" onclick="filterMenu('starters',this)">Starters</button>
+        <button class="menu-tab" onclick="filterMenu('mains',this)">Mains</button>
+        <button class="menu-tab" onclick="filterMenu('desserts',this)">Desserts</button>
+        <button class="menu-tab" onclick="filterMenu('drinks',this)">Drinks</button>
+        </div>
+        <div class="menu-grid" id="menu-grid"></div>
+    </div>
+    </section>
+
+    <!-- EXPERIENCE -->
+    <section class="experience" id="experience">
+    <div class="exp-inner">
+        <div class="exp-header">
+        <div class="fade-up">
+            <div class="section-tag">The Experience</div>
+            <h2 class="section-title">More Than<br/>a <em>Meal</em></h2>
+        </div>
+        <p class="section-body fade-up" style="transition-delay:0.15s">We've curated every detail of your visit — from first arrival to the last sip.</p>
+        </div>
+        <div class="exp-grid">
+        <div class="exp-card fade-up">
+            <div class="exp-icon">🌿</div>
+            <div class="exp-title">Farm-to-Table Sourcing</div>
+            <p class="exp-text">We partner with 12 local farms within 80km of the restaurant, delivering ingredients the same day they're harvested.</p>
+        </div>
+        <div class="exp-card fade-up" style="transition-delay:0.1s">
+            <div class="exp-icon">🔥</div>
+            <div class="exp-title">Live-Fire Cooking</div>
+            <p class="exp-text">Our open kitchen features a wood-fired hearth where our chefs work in full view — flame, smoke, and all.</p>
+        </div>
+        <div class="exp-card fade-up" style="transition-delay:0.2s">
+            <div class="exp-icon">🍷</div>
+            <div class="exp-title">Curated Wine List</div>
+            <p class="exp-text">Our sommelier selects 60+ natural and biodynamic wines, with thoughtful food pairing suggestions for every dish.</p>
+        </div>
+        <div class="exp-card fade-up">
+            <div class="exp-icon">🎵</div>
+            <div class="exp-title">Live Music Nights</div>
+            <p class="exp-text">Every Friday and Saturday evening, local musicians perform acoustic sets from 7PM — the perfect soundtrack to dinner.</p>
+        </div>
+        <div class="exp-card fade-up" style="transition-delay:0.1s">
+            <div class="exp-icon">🎂</div>
+            <div class="exp-title">Private Dining Rooms</div>
+            <p class="exp-text">Host birthdays, anniversaries, or corporate events in our intimate private room — seating up to 22 guests.</p>
+        </div>
+        <div class="exp-card fade-up" style="transition-delay:0.2s">
+            <div class="exp-icon">♿</div>
+            <div class="exp-title">Fully Accessible</div>
+            <p class="exp-text">Our venue is fully wheelchair accessible, with dedicated parking and restroom facilities for guests with mobility needs.</p>
+        </div>
+        </div>
+    </div>
+    </section>
+
+    <!-- RESERVATION -->
+    <section class="reservation" id="reservation">
+    <div class="section-tag">Reserve Your Spot</div>
+    <h2 class="section-title fade-up">Book a <em>Table</em></h2>
+    <p class="section-body fade-up">Reservations recommended, especially on weekends. We'll confirm within 2 hours.</p>
+    <div class="res-form">
+        <input type="text" placeholder="Your Name" id="res-name"/>
+        <input type="email" placeholder="Email Address" id="res-email"/>
+        <input type="date" id="res-date"/>
+        <input type="time" id="res-time" value="19:00"/>
+        <select id="res-guests">
+        <option>1 Guest</option>
+        <option selected>2 Guests</option>
+        <option>3 Guests</option>
+        <option>4 Guests</option>
+        <option>5 Guests</option>
+        <option>6+ Guests</option>
+        </select>
+        <select id="res-occasion">
+        <option value="">Occasion (Optional)</option>
+        <option>Birthday</option>
+        <option>Anniversary</option>
+        <option>Date Night</option>
+        <option>Business Dinner</option>
+        <option>Just Because</option>
+        </select>
+        <input type="text" class="full" placeholder="Special requests (dietary needs, seating preference…)" id="res-notes"/>
+        <div class="res-success" id="res-success">✓ Booking received! We'll confirm your table at <strong id="res-confirm-email"></strong> shortly.</div>
+        <button class="res-submit" onclick="submitReservation()">Confirm Reservation →</button>
+    </div>
+    </section>
+
+    <!-- TESTIMONIALS -->
+    <section class="testimonials" id="testimonials">
+    <div class="test-inner">
+        <div class="test-header fade-up">
+        <div class="section-tag">Guest Reviews</div>
+        <h2 class="section-title">What People <em>Say</em></h2>
+        </div>
+        <div class="test-grid">
+        <div class="test-card fade-up">
+            <div class="stars">★★★★★</div>
+            <div class="test-text">"The wood-fired lamb was one of the best things I've ever eaten. The ambiance is warm and the staff genuinely care about your experience."</div>
+            <div class="test-author">
+            <div class="test-avatar">T</div>
+            <div>
+                <div class="test-name">Thabo Mokoena</div>
+                <div class="test-meta">Regular guest · Google Review</div>
+            </div>
+            </div>
+        </div>
+        <div class="test-card fade-up" style="transition-delay:0.1s">
+            <div class="stars">★★★★★</div>
+            <div class="test-text">"We celebrated our anniversary here and the team went above and beyond. The private room was beautifully set. Absolute perfection."</div>
+            <div class="test-author">
+            <div class="test-avatar">L</div>
+            <div>
+                <div class="test-name">Lerato & James</div>
+                <div class="test-meta">Anniversary dinner · TripAdvisor</div>
+            </div>
+            </div>
+        </div>
+        <div class="test-card fade-up" style="transition-delay:0.2s">
+            <div class="stars">★★★★★</div>
+            <div class="test-text">"From the natural wine list to the seasonal menu — every choice shows thought and care. This is what dining out should feel like."</div>
+            <div class="test-author">
+            <div class="test-avatar">N</div>
+            <div>
+                <div class="test-name">Naledi Dlamini</div>
+                <div class="test-meta">Food blogger · Instagram</div>
+            </div>
+            </div>
+        </div>
+        </div>
+    </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+    <div class="footer-inner">
+        <div>
+        <div class="footer-brand">Ember<span>&</span>Salt</div>
+        <p class="footer-desc">Modern bistro celebrating seasonal ingredients, live-fire cooking, and genuine hospitality.</p>
+        </div>
+        <div class="footer-col">
+        <div class="footer-col-title">Hours</div>
+        <ul>
+            <li><a href="#">Mon–Thu: 12PM–10PM</a></li>
+            <li><a href="#">Fri–Sat: 11AM–11PM</a></li>
+            <li><a href="#">Sunday: 11AM–9PM</a></li>
+        </ul>
+        </div>
+        <div class="footer-col">
+        <div class="footer-col-title">Visit</div>
+        <ul>
+            <li><a href="#">14 Market Lane</a></li>
+            <li><a href="#">City Centre</a></li>
+            <li><a href="#">+27 11 000 0000</a></li>
+            <li><a href="#">hello@embersalt.co.za</a></li>
+        </ul>
+        </div>
+        <div class="footer-col">
+        <div class="footer-col-title">Explore</div>
+        <ul>
+            <li><a href="#menu">Menu</a></li>
+            <li><a href="#reservation">Reservations</a></li>
+            <li><a href="#experience">Private Dining</a></li>
+            <li><a href="#">Gift Cards</a></li>
+        </ul>
+        </div>
+    </div>
+    <div class="footer-bottom">
+        <p>© 2026 Ember & Salt Bistro. All rights reserved.</p>
+        <p style="font-size:0.72rem;color:rgba(255,255,255,0.2)">Full Stack Developer - Owethu Xulu</p>
+    </div>
+    </footer>
+    <script src="script.js"></script>
+</body>
